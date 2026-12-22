@@ -111,7 +111,7 @@ I'm learning by building projects, making mistakes, debugging my code, and impro
 ## 📫 Connect With Me
 
 * 💻 GitHub: [harshith-fullstack](https://github.com/harshith-fullstack)
-* 🔗 LinkedIn: https://www.linkedin.com/in/kamidi-harshith-reddy-670b37430
+* 🔗 LinkedIn: https://www.linkedin.com/in/kamidi-harshith-reddy-a77137457/
 
 ---
 
